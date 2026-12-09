@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ghost Listings — Google Maps 경쟁 업체 등록 정보에 대한 증거 자료집</title>
+<meta name="description" content="하나의 업종, 하나의 도시: Google Maps 경쟁 업체 등록 정보 25건을 공개 데이터만으로 감사하고, 의심 신호가 많은 순으로 순위를 매기며, 공개 증거가 충분한 등록 정보마다 인용 가능한 증거 시트를 제공합니다. $79, 1회 결제.">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ghost Listings — Google Maps 경쟁 업체 등록 정보에 대한 증거 자료집">
+<meta property="og:description" content="하나의 업종, 하나의 도시: Google Maps 경쟁 업체 등록 정보 25건을 공개 데이터만으로 감사하고, 의심 신호가 많은 순으로 순위를 매기며, 공개 증거가 충분한 등록 정보마다 인용 가능한 증거 시트를 제공합니다. $79, 1회 결제.">
+<meta property="og:url" content="https://imbertjules.github.io/gbp-ghost-listings/ko.html">
+<meta property="og:image" content="https://imbertjules.github.io/gbp-ghost-listings/public/ghost-og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://imbertjules.github.io/gbp-ghost-listings/public/ghost-og-image.png">
+<link rel="canonical" href="https://imbertjules.github.io/gbp-ghost-listings/ko.html">
+<style>
+  :root{
+    --ink:#12161c; --ink-2:#3b4657; --gris:#6b7a8f; --trait:#e2e7ee;
+    --papier:#fbfbf9; --carte:#fff; --accent:#0b5c4a; --accent-bg:#eaf4f0; --alerte:#8a3b12; --alerte-bg:#fdf1e9;
+    --radius:10px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--papier);color:var(--ink);
+    font:17px/1.62 "Iowan Old Style","Palatino Linotype",Georgia,serif}
+  .wrap{max-width:52rem;margin:0 auto;padding:0 1.25rem}
+  header.site{border-bottom:1px solid var(--trait);background:#fff}
+  header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 1.25rem}
+  .marque{font:600 .95rem/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.02em}
+  .langues{font:500 .85rem/1 system-ui,sans-serif}
+  .langues a{color:var(--gris);text-decoration:none;padding:.35rem .2rem}
+  .langues a[aria-current]{color:var(--ink);font-weight:700}
+  h1{font-size:clamp(1.8rem,4.6vw,2.7rem);line-height:1.16;margin:2.4rem 0 .8rem;letter-spacing:-.01em}
+  h2{font-size:clamp(1.25rem,2.6vw,1.55rem);line-height:1.25;margin:2.8rem 0 .7rem}
+  h3{font:600 1.02rem/1.35 system-ui,sans-serif;margin:1.6rem 0 .4rem}
+  p{margin:.7rem 0}
+  .chapo{font-size:1.12rem;color:var(--ink-2);max-width:44rem}
+  .fil{font:500 .82rem/1.4 system-ui,sans-serif;color:var(--gris);text-transform:uppercase;letter-spacing:.09em;margin:2rem 0 0}
+  .carte{background:var(--carte);border:1px solid var(--trait);border-radius:var(--radius);padding:1.15rem 1.25rem;margin:1.2rem 0}
+  .grille{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
+  .grille .carte{margin:0}
+  ul,ol{padding-left:1.15rem}
+  li{margin:.4rem 0}
+  .chiffres{display:grid;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));gap:.9rem;margin:1.4rem 0}
+  .chiffre{background:var(--carte);border:1px solid var(--trait);border-radius:var(--radius);padding:1rem}
+  .chiffre b{display:block;font:700 2rem/1 system-ui,sans-serif;color:var(--accent);letter-spacing:-.02em}
+  .chiffre span{display:block;font:500 .84rem/1.35 system-ui,sans-serif;color:var(--gris);margin-top:.45rem}
+  .acheter{background:var(--carte);border:1px solid var(--trait);border-radius:14px;padding:1.6rem 1.35rem;margin:2rem 0;text-align:center}
+  .acheter .prix{font:700 2.6rem/1 system-ui,sans-serif;letter-spacing:-.03em;margin:0}
+  .acheter .prix small{font:500 .95rem/1 system-ui,sans-serif;color:var(--gris);letter-spacing:0}
+  .bouton{display:inline-block;margin:1rem 0 .6rem;padding:.95rem 2rem;border-radius:8px;
+    background:var(--accent);color:#fff;text-decoration:none;
+    font:600 1.05rem/1 system-ui,sans-serif;border:2px solid var(--accent)}
+  .bouton:hover{background:#08473a;border-color:#08473a}
+  .petit{font:.86rem/1.55 system-ui,sans-serif;color:var(--gris)}
+  .note{border-left:3px solid var(--alerte);background:var(--alerte-bg);padding:.85rem 1.1rem;border-radius:0 8px 8px 0;margin:1.3rem 0}
+  footer{border-top:1px solid var(--trait);margin-top:3.5rem;padding:1.6rem 0 2.6rem;font-size:.85rem;color:var(--gris)}
+  footer a{color:var(--ink-2)}
+  a{color:var(--accent)}
+  @media (max-width:32rem){ body{font-size:16px} .acheter .prix{font-size:2.1rem} }
+
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <span class="marque">Ghost Listings Dossier</span>
+    <nav class="langues" aria-label="언어"><a href="./">EN</a> · <a href="fr.html">FR</a> · <a href="langs.html">…</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <p class="fil">증거 자료집 · Google Maps 경쟁 업체 등록 정보</p>
+
+  <h1>실제로는 존재하지 않을 수 있는 등록 정보에 맞서 제출할 수 있는 증거.</h1>
+
+  <p class="chapo">하나의 업종, 하나의 도시. 고객님 주변에서 상위에 노출되는 등록 정보 25건의 공개 페이지를 읽고, 눈에 보이는 의심 신호를 기준으로 순위를 매깁니다. 공개 증거가 충분한 등록 정보마다 인용할 수 있는 증거 시트를 드리며, Google 공식 양식에 붙여 넣을 신고 문안도 함께 제공합니다.</p>
+
+  <div class="acheter" id="acheter">
+    <p class="prix">$79 <small>· 1회 결제</small></p>
+    <p class="petit">등록 정보 25건 감사 · 25건 전체 순위 · 근거가 탄탄한 등록 정보별 증거 시트 · 작성 완료된 신고 문안</p>
+    <a class="bouton" id="cta" href="https://buy.polar.sh/polar_cl_AaYm5HCPBTFqudWGUHDA3Arn5LeWpDTi5T1W91SdFzR" rel="noopener">자료집 구매 — $79</a>
+    <p class="petit" role="status" id="cta-etat">안전한 결제 · 카드 결제 · $79</p>
+    <p class="petit">카드 결제는 판매 주체(merchant of record)인 Polar가 처리합니다. 구독도, 계정 생성도 없습니다.</p>
+  </div>
+
+  <h2>실제로 받으시는 것</h2>
+  <div class="grille">
+    <div class="carte">
+      <h3>1 · 25건 전체 순위표</h3>
+      <p>감사한 모든 등록 정보의 표입니다. 점수, 공개 페이지에서 확인되는 의심 신호, 그리고 각 신호가 나온 항목을 담았습니다. 숨기는 것은 없습니다. 점수가 낮은 등록 정보도 모두 포함됩니다.</p>
+    </div>
+    <div class="carte">
+      <h3>2 · 근거가 탄탄한 등록 정보별 증거 시트</h3>
+      <p>공개 증거가 충분한 등록 정보마다 사실 관계, 출처 링크를 붙여 인용한 Google 정책, 그리고 해당되는 경우 서로 모순되는 두 등록 정보를 정리합니다.</p>
+    </div>
+    <div class="carte">
+      <h3>3 · 바로 붙여 넣을 수 있는 신고 문안</h3>
+      <p>Google의 “제3자: 위반 신고” 양식에 쓸 수 있도록 고객님 명의로 작성합니다. 제출은 고객님의 비즈니스 계정에서 직접 하시며, 저희가 대신 제출하는 일은 없습니다.</p>
+    </div>
+    <div class="carte">
+      <h3>4 · 영어 또는 프랑스어 PDF</h3>
+      <p>요청하신 언어(영어 또는 프랑스어)의 PDF를 이메일로 보내 드립니다. 정렬하거나 전달하기 쉽도록 순위표는 CSV로도 함께 드립니다.</p>
+    </div>
+  </div>
+
+  <h2>약속드리는 내용, 정확하게</h2>
+  <p>이 페이지를 쓰기 전에 진행한 샘플 자료집의 수치입니다. 실제 지역인 프랑스 리옹의 열쇠 업체 25건을 2026년 11월 23일 오전 10시 26분부터 10시 52분 사이에 읽었으며, Google 계정이나 유료 데이터 출처는 사용하지 않았습니다.</p>
+
+  <div class="chiffres">
+    <div class="chiffre"><b>25</b><span>읽고 순위를 매긴 등록 정보</span></div>
+    <div class="chiffre"><b>10</b><span>서로 독립적인 공개 의심 신호가 2개 이상인 등록 정보</span></div>
+    <div class="chiffre"><b>4</b><span>인용 가능한 탄탄한 증거가 있는 등록 정보(주소 공유 또는 상호 중복)</span></div>
+    <div class="chiffre"><b>26 min</b><span>작성 전, 지역당 공개 정보 확인에 걸린 시간</span></div>
+  </div>
+
+  <div class="note">
+    <p><strong>저희는 “증거 25건”을 팔지 않습니다.</strong> 등록 정보 25건으로 이루어진 일반적인 지역에서 Google 앞에서 통하는 것은 4~6건이고, 나머지는 증거가 아니라 논거입니다. 25건 중 25건이 증거라고 약속하는 페이지가 있다면 증거를 지어내는 것입니다. 고객님은 25건 전체의 순위, 각 건에 대한 논거, 그리고 근거가 탄탄한 건에 대한 진짜 증거 시트를 받게 됩니다. 자료집 첫 페이지에서 그 건수를 무엇보다 먼저 밝힙니다.</p>
+  </div>
+
+  <p>이런 감사에서 흔히 판매되는 두 가지 기준은 공개 페이지에서 정직하게 측정할 수 없기 때문에 여기서는 <em>사용하지 않습니다</em>. 등록 정보의 <strong>사진 수</strong>(Google은 쓸 만한 카운터를 노출하지 않습니다)와 <strong>첫 리뷰의 날짜</strong>(공개 목록에서 오래된 순 정렬이 사라져, 첫 리뷰에 닿으려면 목록 전체를 스크롤해야 합니다)입니다. 둘 중 어느 쪽이든 판정을 팔면 측정으로 포장한 의견일 뿐입니다.</p>
+
+  <h2>이 자료집이 하지 않는 일</h2>
+  <ul>
+    <li><strong>대신 제출해 주지 않습니다.</strong> 어디에도 신고가 접수되지 않습니다. 신고는 고객님의 계정에서 고객님의 이름으로 나갑니다. 그래야 신뢰도 얻을 수 있습니다.</li>
+    <li><strong>삭제를 약속하지 않습니다.</strong> 결정은 Google이 하며, Google만 합니다. 판매하는 것은 증거와 문안이지 결과가 아닙니다.</li>
+    <li><strong>누구도 사기꾼이라 부르지 않습니다.</strong> 같은 주소는 실제 공동 작업장일 수 있고, 중복된 상호는 두 번째 지점일 수 있습니다. 자료집은 공개된 사실을 보고하고, 점수를 매기고, Google 자체의 정책을 인용합니다. 판단은 Google의 몫입니다.</li>
+    <li><strong>비공개 데이터를 쓰지 않습니다.</strong> 방문자라면 누구나 공개 등록 페이지에서 볼 수 있는 정보만 사용합니다. 표시 이름, 카테고리, 주소, 전화번호, 웹사이트, 평점, 리뷰 수, 영업시간입니다.</li>
+  </ul>
+
+  <h2>어떤 모습인지 미리 보기</h2>
+  <p><a href="sample-ko.html">익명 처리된 샘플 자료집 → →</a> 리옹 열쇠 업체 자료집에서 모든 회사명, 도로 주소, 전화번호를 가린 것입니다. 보여 드리는 것은 결과물의 형식이지, 실명 업체에 대한 고발이 아닙니다.</p>
+
+  <h2>48시간이 진행되는 방식</h2>
+  <ol>
+    <li>결제합니다. 계정도 구독도 필요 없습니다.</li>
+    <li>영수증 이메일에 <strong>업종</strong>과 <strong>도시</strong> 두 가지를 회신해 주세요(이미 알고 계신 동네나 주소가 있다면 함께). 1분이면 됩니다. 한국어, 영어, 프랑스어 모두 괜찮습니다.</li>
+    <li><strong>영업시간 기준 48시간</strong> 이내에 PDF와 CSV를 이메일로 받으십니다. 해당 지역의 등록 정보가 너무 적어 감사가 어렵다면(10건 미만), 빈 순위표를 파는 대신 시작 전에 알려 드립니다.</li>
+  </ol>
+
+  <h2>자주 묻는 질문</h2>
+  <h3>합법인가요?</h3>
+  <p>네. 자료집의 모든 항목은 누구나 열어 볼 수 있는 공개 페이지에 있는 것입니다. 비공개 계정에서 가져오는 것은 없고, Google 계정도 사용하지 않으며, 개인에 관한 개인정보도 수집하지 않습니다. 등록 정보가 공개하는 사업체 정보만 다룹니다.</p>
+  <h3>누가 구매하나요?</h3>
+  <p>자기 등록 정보 위에 유령 경쟁 업체가 올라와 있는 것을 보는 지역 업체(열쇠, 배관, 난방 설비, 정비소 등)와, 여러 업체의 등록 정보를 관리하며 도시별 자료집이 필요한 로컬 SEO 에이전시입니다.</p>
+  <h3>경쟁 업체에 알려지나요?</h3>
+  <p>아니요. 누구에게도 아무것도 전송되지 않습니다. 자료집을 받는 사람은 고객님뿐이며, 신고를 할지, 언제 할지는 고객님이 정합니다.</p>
+  <h3>다른 도시나 업종을 요청할 수 있나요?</h3>
+  <p>네. 그것이 바로 이 상품입니다. 자료집 하나는 한 도시의 한 업종을 다룹니다. 여러 도시가 필요하면 도시별로 하나씩 구매하세요.</p>
+  <h3>자료집에서 아무것도 발견되지 않으면요?</h3>
+  <p>그렇다면 그렇다고 말씀드리고, 순위표로 증명합니다. 25건 모두 진짜처럼 보이는 지역도 하나의 실제 답입니다. 어디에 시간을 쓰지 <em>말아야</em> 하는지를 알려 주니까요. 순위표는 그대로 받으십니다.</p>
+
+  <div class="acheter">
+    <p class="prix">$79 <small>· 1회 결제</small></p>
+    <a class="bouton" href="https://buy.polar.sh/polar_cl_AaYm5HCPBTFqudWGUHDA3Arn5LeWpDTi5T1W91SdFzR" rel="noopener">자료집 구매 — $79</a>
+    <p class="petit">카드 결제, 처리는 Polar(판매 대행자)가 담당합니다. 영업시간 기준 48시간 이내에 전달됩니다.</p>
+  </div>
+
+  <h2 id="mentions">발행자</h2>
+  <p class="petit">Jules Imbert — 개인 사업자(EI JULES IMBERT, micro-entreprise), SIREN 808 657 993, 등록 주소: 36 rue Lautréamont, 93300 Aubervilliers, France. 연락처: <a href="mailto:imbertjules@gmail.com">imbertjules@gmail.com</a>. 부가가치세 해당 없음(프랑스 조세법전 제293 B조). 이 자료집은 문서화 서비스로서 법률 자문이 아니며, Google의 어떠한 결정도 보장하지 않습니다.</p>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Ghost Listings Dossier</strong> — Google Maps 경쟁 업체 등록 정보에 대한 공개 데이터 감사. 자료집 하나당 한 업종, 한 도시.<br>
+    샘플 수치는 2026년 11월 23일 리옹의 열쇠 업체 등록 정보 25건을 대상으로 한 실제 감사에서 나왔습니다.
+    <a href="./">영어 버전</a> · <a href="fr.html">프랑스어 버전</a> · <a href="sample-ko.html">익명 처리된 샘플</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

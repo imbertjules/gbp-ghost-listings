@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ghost Listings — Dokumentace důkazů o konkurenčních záznamech na Google Maps</title>
+<meta name="description" content="Jeden obor, jedno město: 25 konkurenčních záznamů na Google Maps prověřených z veřejných dat, seřazených podle varovných signálů, s citovatelným důkazním listem ke každému záznamu, u něhož veřejný důkaz obstojí. $79, jednorázově.">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ghost Listings — Dokumentace důkazů o konkurenčních záznamech na Google Maps">
+<meta property="og:description" content="Jeden obor, jedno město: 25 konkurenčních záznamů na Google Maps prověřených z veřejných dat, seřazených podle varovných signálů, s citovatelným důkazním listem ke každému záznamu, u něhož veřejný důkaz obstojí. $79, jednorázově.">
+<meta property="og:url" content="https://imbertjules.github.io/gbp-ghost-listings/cs.html">
+<meta property="og:image" content="https://imbertjules.github.io/gbp-ghost-listings/public/ghost-og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://imbertjules.github.io/gbp-ghost-listings/public/ghost-og-image.png">
+<link rel="canonical" href="https://imbertjules.github.io/gbp-ghost-listings/cs.html">
+<style>
+  :root{
+    --ink:#12161c; --ink-2:#3b4657; --gris:#6b7a8f; --trait:#e2e7ee;
+    --papier:#fbfbf9; --carte:#fff; --accent:#0b5c4a; --accent-bg:#eaf4f0; --alerte:#8a3b12; --alerte-bg:#fdf1e9;
+    --radius:10px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--papier);color:var(--ink);
+    font:17px/1.62 "Iowan Old Style","Palatino Linotype",Georgia,serif}
+  .wrap{max-width:52rem;margin:0 auto;padding:0 1.25rem}
+  header.site{border-bottom:1px solid var(--trait);background:#fff}
+  header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 1.25rem}
+  .marque{font:600 .95rem/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.02em}
+  .langues{font:500 .85rem/1 system-ui,sans-serif}
+  .langues a{color:var(--gris);text-decoration:none;padding:.35rem .2rem}
+  .langues a[aria-current]{color:var(--ink);font-weight:700}
+  h1{font-size:clamp(1.8rem,4.6vw,2.7rem);line-height:1.16;margin:2.4rem 0 .8rem;letter-spacing:-.01em}
+  h2{font-size:clamp(1.25rem,2.6vw,1.55rem);line-height:1.25;margin:2.8rem 0 .7rem}
+  h3{font:600 1.02rem/1.35 system-ui,sans-serif;margin:1.6rem 0 .4rem}
+  p{margin:.7rem 0}
+  .chapo{font-size:1.12rem;color:var(--ink-2);max-width:44rem}
+  .fil{font:500 .82rem/1.4 system-ui,sans-serif;color:var(--gris);text-transform:uppercase;letter-spacing:.09em;margin:2rem 0 0}
+  .carte{background:var(--carte);border:1px solid var(--trait);border-radius:var(--radius);padding:1.15rem 1.25rem;margin:1.2rem 0}
+  .grille{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
+  .grille .carte{margin:0}
+  ul,ol{padding-left:1.15rem}
+  li{margin:.4rem 0}
+  .chiffres{display:grid;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));gap:.9rem;margin:1.4rem 0}
+  .chiffre{background:var(--carte);border:1px solid var(--trait);border-radius:var(--radius);padding:1rem}
+  .chiffre b{display:block;font:700 2rem/1 system-ui,sans-serif;color:var(--accent);letter-spacing:-.02em}
+  .chiffre span{display:block;font:500 .84rem/1.35 system-ui,sans-serif;color:var(--gris);margin-top:.45rem}
+  .acheter{background:var(--carte);border:1px solid var(--trait);border-radius:14px;padding:1.6rem 1.35rem;margin:2rem 0;text-align:center}
+  .acheter .prix{font:700 2.6rem/1 system-ui,sans-serif;letter-spacing:-.03em;margin:0}
+  .acheter .prix small{font:500 .95rem/1 system-ui,sans-serif;color:var(--gris);letter-spacing:0}
+  .bouton{display:inline-block;margin:1rem 0 .6rem;padding:.95rem 2rem;border-radius:8px;
+    background:var(--accent);color:#fff;text-decoration:none;
+    font:600 1.05rem/1 system-ui,sans-serif;border:2px solid var(--accent)}
+  .bouton:hover{background:#08473a;border-color:#08473a}
+  .petit{font:.86rem/1.55 system-ui,sans-serif;color:var(--gris)}
+  .note{border-left:3px solid var(--alerte);background:var(--alerte-bg);padding:.85rem 1.1rem;border-radius:0 8px 8px 0;margin:1.3rem 0}
+  footer{border-top:1px solid var(--trait);margin-top:3.5rem;padding:1.6rem 0 2.6rem;font-size:.85rem;color:var(--gris)}
+  footer a{color:var(--ink-2)}
+  a{color:var(--accent)}
+  @media (max-width:32rem){ body{font-size:16px} .acheter .prix{font-size:2.1rem} }
+
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <span class="marque">Ghost Listings Dossier</span>
+    <nav class="langues" aria-label="Jazyk"><a href="./">EN</a> · <a href="fr.html">FR</a> · <a href="langs.html">…</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <p class="fil">Dokumentace důkazů · konkurenční záznamy na Google Maps</p>
+
+  <h1>Důkazy, které můžete podat proti záznamům, jež možná neexistují.</h1>
+
+  <p class="chapo">Jeden obor, jedno město. Přečteme veřejné stránky 25 záznamů, které se řadí kolem vás, seřadíme je podle viditelných varovných signálů a ke každému záznamu, u něhož veřejný důkaz obstojí, vám předáme citovatelný důkazní list — navíc text stížnosti, který vložíte přímo do formuláře samotného Googlu.</p>
+
+  <div class="acheter" id="acheter">
+    <p class="prix">$79 <small>· jednorázově</small></p>
+    <p class="petit">prověřeno 25 záznamů · pořadí všech 25 · důkazní list ke každému solidnímu záznamu · předpřipravený text stížnosti</p>
+    <a class="bouton" id="cta" href="https://buy.polar.sh/polar_cl_AaYm5HCPBTFqudWGUHDA3Arn5LeWpDTi5T1W91SdFzR" rel="noopener">Koupit dokumentaci — $79</a>
+    <p class="petit" role="status" id="cta-etat">Zabezpečená platba · platba kartou · $79 / 79 $</p>
+    <p class="petit">Platbu kartou zpracovává Polar, který vystupuje jako merchant of record (prodávající v zastoupení). Žádné předplatné, žádný účet k vytvoření.</p>
+  </div>
+
+  <h2>Co přesně získáte</h2>
+  <div class="grille">
+    <div class="carte">
+      <h3>1 · Kompletní pořadí všech 25</h3>
+      <p>Tabulka všech prověřených záznamů s jejich skóre, varovnými signály viditelnými na veřejné stránce a polem, z něhož každý signál pochází. Nic se neskrývá: uvedeny jsou i záznamy s nízkým skóre.</p>
+    </div>
+    <div class="carte">
+      <h3>2 · Důkazní list ke každému solidnímu záznamu</h3>
+      <p>Ke každému záznamu, u něhož veřejný důkaz obstojí: fakta, citované pravidlo Googlu s odkazem na zdroj a — pokud to tak je — dva záznamy, které si navzájem odporují.</p>
+    </div>
+    <div class="carte">
+      <h3>3 · Text stížnosti, připravený k vložení</h3>
+      <p>Napsaný vaším jménem pro formulář Googlu „Třetí strany: nahlásit porušení“. Podáváte ho ze svého vlastního firemního účtu — my nikdy nic nepodáváme vaším jménem.</p>
+    </div>
+    <div class="carte">
+      <h3>4 · PDF v angličtině nebo francouzštině</h3>
+      <p>Doručené e-mailem, v jazyce, o který požádáte, spolu s tabulkou pořadí ve formátu CSV, abyste ji mohli třídit nebo přeposílat.</p>
+    </div>
+  </div>
+
+  <h2>Slib, přesně vymezený</h2>
+  <p>Toto jsou čísla ukázkové dokumentace, kterou jsme vytvořili před napsáním této stránky — skutečná oblast, Lyon (Francie), zámečníci, 25 záznamů přečtených 23. listopadu 2026 mezi 10:26 a 10:52 dopoledne, bez účtu Google a bez placeného zdroje dat:</p>
+
+  <div class="chiffres">
+    <div class="chiffre"><b>25</b><span>přečtených a seřazených záznamů</span></div>
+    <div class="chiffre"><b>10</b><span>s alespoň dvěma nezávislými veřejnými varovnými signály</span></div>
+    <div class="chiffre"><b>4</b><span>se solidním, citovatelným důkazem (sdílená adresa nebo zdvojený název)</span></div>
+    <div class="chiffre"><b>26 min</b><span>veřejného čtení na oblast, před sepsáním</span></div>
+  </div>
+
+  <div class="note">
+    <p><strong>Neprodáváme „25 důkazů“.</strong> V typické oblasti s 25 záznamy jich před Googlem obstojí čtyři až šest, zbytek jsou argumenty, nikoli důkazy. Stránka slibující 25 důkazů pro 25 záznamů by je vymýšlela. Dostanete pořadí všech 25, argument ke každému z nich a skutečný důkazní list k těm, které obstojí — první strana vaší dokumentace tyto počty uvádí jako vůbec první.</p>
+  </div>
+
+  <p>Dvě kritéria, která se u tohoto druhu auditu často prodávají, se zde <em>nepoužívají</em>, protože je z veřejných stránek nelze změřit poctivě: <strong>počet fotografií</strong> u záznamu (Google nezobrazuje použitelné počítadlo) a <strong>datum první recenze</strong> (veřejný seznam už nenabízí řazení od nejstarších — k první recenzi se dostanete jen prolistováním celého seznamu). Prodávat vám verdikt o jednom či druhém by byl názor převlečený za měření.</p>
+
+  <h2>Co tato dokumentace nedělá</h2>
+  <ul>
+    <li><strong>Nic za vás nepodává.</strong> Nikam se neodesílá žádné hlášení. Stížnost odchází z vašeho účtu, vaším jménem — právě to ji činí věrohodnou.</li>
+    <li><strong>Neslibuje žádné odstranění.</strong> Rozhoduje Google, a to jen Google. Prodávají se důkazy a text, ne výsledek.</li>
+    <li><strong>Nikoho nenařkne z podvodu.</strong> Sdílená adresa může být skutečná společná dílna; zdvojený název může být druhá pobočka. Dokumentace uvádí veřejná fakta, hodnotí je skóre a cituje vlastní pravidla Googlu. Posouzení náleží Googlu.</li>
+    <li><strong>Nepoužívá žádná soukromá data.</strong> Jen to, co vidí každý návštěvník na veřejných stránkách záznamů: zobrazený název, kategorii, adresu, telefon, web, hodnocení, počet recenzí, otevírací dobu.</li>
+  </ul>
+
+  <h2>Podívejte se, jak vypadá</h2>
+  <p><a href="sample-cs.html">Ukázková dokumentace, anonymizovaná →</a> Je to dokumentace o lyonských zámečnících, v níž je každý název firmy, adresa ulice i telefonní číslo zakryté. Ukazujeme podobu toho, co dostanete, nikoli obvinění proti jmenovaným firmám.</p>
+
+  <h2>Jak funguje 48 hodin</h2>
+  <ol>
+    <li>Zaplatíte. Žádný účet, žádné předplatné.</li>
+    <li>Odpovíte na e-mail s potvrzením platby dvěma údaji: svým oborem a městem (plus čtvrtí nebo adresami, které už znáte, pokud je máte). Jedna minuta, v češtině, angličtině nebo francouzštině.</li>
+    <li>Během 48 pracovních hodin vám e-mailem doručíme PDF a CSV. Pokud se oblast ukáže jako příliš řídká na audit (méně než deset záznamů), řekneme vám to předem, místo abychom vám prodali prázdné pořadí.</li>
+  </ol>
+
+  <h2>Otázky</h2>
+  <h3>Je to legální?</h3>
+  <p>Ano. Každé pole v dokumentaci pochází z veřejné stránky, kterou může otevřít každý návštěvník. Nic se nezískává ze soukromého účtu, nepoužívá se žádný účet Google a neshromažďují se žádné osobní údaje o jednotlivcích — jen firemní informace, které záznam sám zveřejňuje.</p>
+  <h3>Kdo to kupuje?</h3>
+  <p>Místní řemeslník, který nad svým vlastním záznamem vidí fantomové konkurenty — zámečníci, instalatéři, topenáři, autoservisy — a místní SEO agentura, která spravuje záznamy několika takových firem a potřebuje dokumentaci pro každé město.</p>
+  <h3>Dozvědí se to moji konkurenti?</h3>
+  <p>Ne. Nikomu se nic neodesílá. Jste jediným příjemcem dokumentace; zda podáte stížnost a kdy, je jen na vás.</p>
+  <h3>Mohu požádat o jiné město nebo jiný obor?</h3>
+  <p>Ano — právě to je podstata produktu. Jedna dokumentace pokrývá jeden obor v jednom městě. Pro více měst si koupíte jednu na každé město.</p>
+  <h3>Co když dokumentace nic nenajde?</h3>
+  <p>Pak to řekne, a pořadí to dokládá. Oblast, kde všech 25 záznamů vypadá věrohodně, je skutečná odpověď: říká vám, kde <em>neutrácet</em> čas. Pořadí dostanete i tak.</p>
+
+  <div class="acheter">
+    <p class="prix">$79 <small>· jednorázově</small></p>
+    <a class="bouton" href="https://buy.polar.sh/polar_cl_AaYm5HCPBTFqudWGUHDA3Arn5LeWpDTi5T1W91SdFzR" rel="noopener">Koupit dokumentaci — $79</a>
+    <p class="petit">Platba kartou, zpracovává Polar (merchant of record). Doručení do 48 pracovních hodin.</p>
+  </div>
+
+  <h2 id="mentions">Provozovatel</h2>
+  <p class="petit">Jules Imbert — osoba samostatně výdělečně činná (EI JULES IMBERT, francouzská „micro-entreprise“, tedy zjednodušený režim drobného podnikatele), SIREN 808 657 993, sídlem 36 rue Lautréamont, 93300 Aubervilliers, Francie. Kontakt: <a href="mailto:imbertjules@gmail.com">imbertjules@gmail.com</a>. DPH se neuplatňuje, čl. 293 B francouzského daňového zákoníku (Code général des impôts; osvobození od DPH pro malé podnikatele). Dokumentace je službou zpracování podkladů: není právním poradenstvím a nezaručuje žádné rozhodnutí Googlu.</p>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Ghost Listings Dossier</strong> — audit konkurenčních záznamů na Google Maps z veřejných dat, jeden obor a jedno město na jednu dokumentaci.<br>
+    Čísla z ukázky pocházejí ze skutečného auditu 25 záznamů zámečníků v Lyonu, 23. listopadu 2026.
+    <a href="./">English version</a> · <a href="fr.html">Version française</a> · <a href="sample-cs.html">Anonymizovaná ukázka</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

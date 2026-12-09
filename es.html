@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ghost Listings — Dosier de pruebas sobre fichas de la competencia en Google Maps</title>
+<meta name="description" content="Un oficio, una ciudad: 25 fichas de la competencia en Google Maps auditadas con datos públicos, ordenadas por señales de alerta, con una hoja de pruebas citable por cada ficha cuya prueba pública se sostiene. $79, pago único.">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ghost Listings — Dosier de pruebas sobre fichas de la competencia en Google Maps">
+<meta property="og:description" content="Un oficio, una ciudad: 25 fichas de la competencia en Google Maps auditadas con datos públicos, ordenadas por señales de alerta, con una hoja de pruebas citable por cada ficha cuya prueba pública se sostiene. $79, pago único.">
+<meta property="og:url" content="https://imbertjules.github.io/gbp-ghost-listings/es.html">
+<meta property="og:image" content="https://imbertjules.github.io/gbp-ghost-listings/public/ghost-og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://imbertjules.github.io/gbp-ghost-listings/public/ghost-og-image.png">
+<link rel="canonical" href="https://imbertjules.github.io/gbp-ghost-listings/es.html">
+<style>
+  :root{
+    --ink:#12161c; --ink-2:#3b4657; --gris:#6b7a8f; --trait:#e2e7ee;
+    --papier:#fbfbf9; --carte:#fff; --accent:#0b5c4a; --accent-bg:#eaf4f0; --alerte:#8a3b12; --alerte-bg:#fdf1e9;
+    --radius:10px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--papier);color:var(--ink);
+    font:17px/1.62 "Iowan Old Style","Palatino Linotype",Georgia,serif}
+  .wrap{max-width:52rem;margin:0 auto;padding:0 1.25rem}
+  header.site{border-bottom:1px solid var(--trait);background:#fff}
+  header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 1.25rem}
+  .marque{font:600 .95rem/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.02em}
+  .langues{font:500 .85rem/1 system-ui,sans-serif}
+  .langues a{color:var(--gris);text-decoration:none;padding:.35rem .2rem}
+  .langues a[aria-current]{color:var(--ink);font-weight:700}
+  h1{font-size:clamp(1.8rem,4.6vw,2.7rem);line-height:1.16;margin:2.4rem 0 .8rem;letter-spacing:-.01em}
+  h2{font-size:clamp(1.25rem,2.6vw,1.55rem);line-height:1.25;margin:2.8rem 0 .7rem}
+  h3{font:600 1.02rem/1.35 system-ui,sans-serif;margin:1.6rem 0 .4rem}
+  p{margin:.7rem 0}
+  .chapo{font-size:1.12rem;color:var(--ink-2);max-width:44rem}
+  .fil{font:500 .82rem/1.4 system-ui,sans-serif;color:var(--gris);text-transform:uppercase;letter-spacing:.09em;margin:2rem 0 0}
+  .carte{background:var(--carte);border:1px solid var(--trait);border-radius:var(--radius);padding:1.15rem 1.25rem;margin:1.2rem 0}
+  .grille{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
+  .grille .carte{margin:0}
+  ul,ol{padding-left:1.15rem}
+  li{margin:.4rem 0}
+  .chiffres{display:grid;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));gap:.9rem;margin:1.4rem 0}
+  .chiffre{background:var(--carte);border:1px solid var(--trait);border-radius:var(--radius);padding:1rem}
+  .chiffre b{display:block;font:700 2rem/1 system-ui,sans-serif;color:var(--accent);letter-spacing:-.02em}
+  .chiffre span{display:block;font:500 .84rem/1.35 system-ui,sans-serif;color:var(--gris);margin-top:.45rem}
+  .acheter{background:var(--carte);border:1px solid var(--trait);border-radius:14px;padding:1.6rem 1.35rem;margin:2rem 0;text-align:center}
+  .acheter .prix{font:700 2.6rem/1 system-ui,sans-serif;letter-spacing:-.03em;margin:0}
+  .acheter .prix small{font:500 .95rem/1 system-ui,sans-serif;color:var(--gris);letter-spacing:0}
+  .bouton{display:inline-block;margin:1rem 0 .6rem;padding:.95rem 2rem;border-radius:8px;
+    background:var(--accent);color:#fff;text-decoration:none;
+    font:600 1.05rem/1 system-ui,sans-serif;border:2px solid var(--accent)}
+  .bouton:hover{background:#08473a;border-color:#08473a}
+  .petit{font:.86rem/1.55 system-ui,sans-serif;color:var(--gris)}
+  .note{border-left:3px solid var(--alerte);background:var(--alerte-bg);padding:.85rem 1.1rem;border-radius:0 8px 8px 0;margin:1.3rem 0}
+  footer{border-top:1px solid var(--trait);margin-top:3.5rem;padding:1.6rem 0 2.6rem;font-size:.85rem;color:var(--gris)}
+  footer a{color:var(--ink-2)}
+  a{color:var(--accent)}
+  @media (max-width:32rem){ body{font-size:16px} .acheter .prix{font-size:2.1rem} }
+
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <span class="marque">Ghost Listings Dossier</span>
+    <nav class="langues" aria-label="Idioma"><a href="./">EN</a> · <a href="fr.html">FR</a> · <a href="langs.html">…</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <p class="fil">Dosier de pruebas · fichas de la competencia en Google Maps</p>
+
+  <h1>Pruebas que puede presentar contra fichas que quizá no existen.</h1>
+
+  <p class="chapo">Un oficio, una ciudad. Leemos las páginas públicas de las 25 fichas que se posicionan a su alrededor, las ordenamos por señales de alerta visibles y le entregamos una hoja de pruebas citable por cada ficha cuya prueba pública se sostiene, además del texto de denuncia para pegar en el formulario del propio Google.</p>
+
+  <div class="acheter" id="acheter">
+    <p class="prix">$79 <small>· pago único</small></p>
+    <p class="petit">25 fichas auditadas · clasificación de las 25 · hoja de pruebas por cada ficha sólida · texto de denuncia ya redactado</p>
+    <a class="bouton" id="cta" href="https://buy.polar.sh/polar_cl_AaYm5HCPBTFqudWGUHDA3Arn5LeWpDTi5T1W91SdFzR" rel="noopener">Comprar el dosier — $79</a>
+    <p class="petit" role="status" id="cta-etat">Pago seguro · con tarjeta · $79 / 79 $</p>
+    <p class="petit">El pago con tarjeta lo gestiona Polar, que actúa como merchant of record (comerciante de referencia). Sin suscripción, sin crear ninguna cuenta.</p>
+  </div>
+
+  <h2>Lo que recibe exactamente</h2>
+  <div class="grille">
+    <div class="carte">
+      <h3>1 · La clasificación completa de las 25</h3>
+      <p>Una tabla con todas las fichas auditadas, con su puntuación, las señales de alerta visibles en su página pública y el campo del que procede cada señal. Nada se oculta: también aparecen las fichas con puntuación baja.</p>
+    </div>
+    <div class="carte">
+      <h3>2 · Una hoja de pruebas por cada ficha sólida</h3>
+      <p>Para cada ficha cuya prueba pública se sostiene: los hechos, la norma de Google citada con su enlace de origen y, cuando es el caso, las dos fichas que se contradicen entre sí.</p>
+    </div>
+    <div class="carte">
+      <h3>3 · El texto de denuncia, listo para pegar</h3>
+      <p>Redactado en su nombre, para el formulario de Google «Terceros: notificar una infracción». Usted lo presenta desde su propia cuenta de empresa: nosotros nunca presentamos nada en su nombre.</p>
+    </div>
+    <div class="carte">
+      <h3>4 · Un PDF, en inglés o en francés</h3>
+      <p>Entregado por correo electrónico, en el idioma que pida, con la tabla de clasificación en CSV para que pueda ordenarla o reenviarla.</p>
+    </div>
+  </div>
+
+  <h2>La promesa, con exactitud</h2>
+  <p>Estas son las cifras del dosier de muestra que elaboramos antes de escribir esta página: una zona real, Lyon (Francia), cerrajeros, 25 fichas leídas el 23 de noviembre de 2026 entre las 10:26 y las 10:52 de la mañana, sin cuenta de Google y sin ninguna fuente de datos de pago:</p>
+
+  <div class="chiffres">
+    <div class="chiffre"><b>25</b><span>fichas leídas y clasificadas</span></div>
+    <div class="chiffre"><b>10</b><span>con al menos dos señales de alerta públicas independientes</span></div>
+    <div class="chiffre"><b>4</b><span>con prueba sólida y citable (dirección compartida o nombre duplicado)</span></div>
+    <div class="chiffre"><b>26 min</b><span>de lectura pública por zona, antes de redactar</span></div>
+  </div>
+
+  <div class="note">
+    <p><strong>No vendemos «25 pruebas».</strong> En una zona típica de 25 fichas, entre cuatro y seis se sostienen ante Google; el resto son argumentos, no pruebas. Una página que prometiera 25 pruebas para 25 fichas las estaría inventando. Usted recibe la clasificación de las 25, el argumento de cada una y una hoja de pruebas real para las que se sostienen; la primera página de su dosier indica esas cifras antes que nada.</p>
+  </div>
+
+  <p>Dos criterios que a menudo se venden en este tipo de auditoría <em>no</em> se utilizan aquí, porque no pueden medirse honestamente a partir de páginas públicas: el <strong>número de fotos</strong> de una ficha (Google no muestra un contador utilizable) y la <strong>fecha de la primera reseña</strong> (la lista pública ya no ofrece orden de más antigua a más reciente: llegar a la primera reseña obliga a desplazarse por toda la lista). Venderle un veredicto sobre cualquiera de los dos sería una opinión disfrazada de medición.</p>
+
+  <h2>Lo que este dosier no hace</h2>
+  <ul>
+    <li><strong>No presenta nada por usted.</strong> No se envía ninguna denuncia a ninguna parte. La denuncia sale de su cuenta, en su nombre: eso es también lo que la hace creíble.</li>
+    <li><strong>No promete ninguna eliminación.</strong> Decide Google, y solo Google. Lo que se vende son las pruebas y el texto, no el resultado.</li>
+    <li><strong>No acusa a nadie de fraude.</strong> Una dirección compartida puede ser un taller compartido real; un nombre duplicado puede ser una segunda sucursal. El dosier recoge hechos públicos, los puntúa y cita las propias normas de Google. El juicio corresponde a Google.</li>
+    <li><strong>No utiliza datos privados.</strong> Solo lo que cualquier visitante ve en las páginas públicas de las fichas: nombre mostrado, categoría, dirección, teléfono, sitio web, valoración, número de reseñas, horario.</li>
+  </ul>
+
+  <h2>Vea cómo es por dentro</h2>
+  <p><a href="sample-es.html">El dosier de muestra, anonimizado →</a> Es el dosier de los cerrajeros de Lyon con todos los nombres de empresa, direcciones y teléfonos enmascarados. Mostramos la forma del entregable, no acusaciones contra negocios identificados por su nombre.</p>
+
+  <h2>Cómo funcionan las 48 horas</h2>
+  <ol>
+    <li>Usted paga. Sin cuenta, sin suscripción.</li>
+    <li>Responde al correo del recibo con dos datos: su oficio y su ciudad (más el barrio o las direcciones que ya conozca, si las tiene). Un minuto, en español, inglés o francés.</li>
+    <li>En un plazo de 48 horas laborables recibe el PDF y el CSV por correo electrónico. Si la zona resulta demasiado escasa para auditarla (menos de diez fichas), se lo decimos antes de empezar en lugar de venderle una clasificación vacía.</li>
+  </ol>
+
+  <h2>Preguntas</h2>
+  <h3>¿Es legal?</h3>
+  <p>Sí. Cada campo del dosier figura en una página pública que cualquier visitante puede abrir. No se extrae nada de una cuenta privada, no se usa ninguna cuenta de Google y no se recopilan datos personales de particulares: solo la información comercial que publica la propia ficha.</p>
+  <h3>¿Quién compra esto?</h3>
+  <p>El profesional local que ve competidores fantasma por encima de su propia ficha —cerrajeros, fontaneros, técnicos de calefacción, talleres— y la agencia de SEO local que mantiene las fichas de varios de ellos y necesita un dosier por ciudad.</p>
+  <h3>¿Se enterarán mis competidores?</h3>
+  <p>No. No se envía nada a nadie. Usted es el único destinatario del dosier; si presenta una denuncia, y cuándo, es decisión suya.</p>
+  <h3>¿Puedo pedir otra ciudad u otro oficio?</h3>
+  <p>Sí, de eso trata el producto. Un dosier cubre un oficio en una ciudad. Para varias ciudades, compre uno por ciudad.</p>
+  <h3>¿Y si el dosier no encuentra nada?</h3>
+  <p>Entonces lo dice, con la clasificación como prueba. Una zona en la que las 25 fichas parecen auténticas es una respuesta real: le indica dónde <em>no</em> perder el tiempo. La clasificación la recibe igualmente.</p>
+
+  <div class="acheter">
+    <p class="prix">$79 <small>· pago único</small></p>
+    <a class="bouton" href="https://buy.polar.sh/polar_cl_AaYm5HCPBTFqudWGUHDA3Arn5LeWpDTi5T1W91SdFzR" rel="noopener">Comprar el dosier — $79</a>
+    <p class="petit">Pago con tarjeta, gestionado por Polar (merchant of record). Entrega en un plazo de 48 horas laborables.</p>
+  </div>
+
+  <h2 id="mentions">Editor</h2>
+  <p class="petit">Jules Imbert — empresario individual (EI JULES IMBERT, microempresa francesa «micro-entreprise», equivalente a un autónomo de régimen simplificado), SIREN 808 657 993, con domicilio en 36 rue Lautréamont, 93300 Aubervilliers, Francia. Contacto: <a href="mailto:imbertjules@gmail.com">imbertjules@gmail.com</a>. IVA no aplicable, art. 293 B del Código General de Impuestos francés (Code général des impôts; régimen de franquicia en base). El dosier es un servicio de documentación: no constituye asesoramiento jurídico y no garantiza ninguna decisión de Google.</p>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Ghost Listings Dossier</strong> — auditoría con datos públicos de fichas de la competencia en Google Maps, un oficio y una ciudad por dosier.<br>
+    Las cifras de la muestra proceden de una auditoría real de 25 fichas de cerrajeros en Lyon, el 23 de noviembre de 2026.
+    <a href="./">English version</a> · <a href="fr.html">Version française</a> · <a href="sample-es.html">Muestra anonimizada</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
