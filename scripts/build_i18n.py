@@ -265,13 +265,28 @@ def sample_page(t: dict, sample_body: str) -> str:
     html_lang = t["html_lang"]
     html_dir = t.get("dir", "ltr")
     page_file = t["page_file"]
+    sample_file = t["sample_file"]
     s = t["sample"]
     rtl = rtl_extra(html_dir)
     head = SAMPLE_HEAD
+    html_open = f'<html lang="{html_lang}"' + (' dir="rtl">' if html_dir == "rtl" else ">")
+    head = re.sub(r"<html[^>]*>", html_open, head, count=1)
+    head = re.sub(r"<title>.*?</title>", f"<title>{esc(s['h1'])}</title>", head, count=1)
+    if "chapo" in s:
+        head = re.sub(
+            r'<meta name="description" content="[^"]*">',
+            f'<meta name="description" content="{esc(s["chapo"][:300])}">',
+            head,
+            count=1,
+        )
+    head = head.replace(
+        f"{BASE_URL}sample.html",
+        f"{BASE_URL}{sample_file}",
+    )
     if rtl:
         head = head.replace("</style>", rtl + "</style>")
     nav_label = s.get("nav_back", "Back to the dossier")
-    return f"""{head}<body{" dir=\"rtl\"" if html_dir == "rtl" else ""}>
+    return f"""{head}<body>
 
 <header class="site">
   <div class="wrap">
@@ -386,6 +401,8 @@ def patch_en_fr_nav() -> None:
         (ROOT / "fr.html", fr_nav_old, fr_nav_new),
     ]:
         text = path.read_text(encoding="utf-8")
+        if new in text:
+            continue
         if old not in text:
             raise SystemExit(f"nav pattern missing in {path}")
         path.write_text(text.replace(old, new, 1), encoding="utf-8")

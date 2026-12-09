@@ -45,7 +45,7 @@
   "not4": "<strong>No utiliza datos privados.</strong> Solo lo que cualquier visitante ve en las páginas públicas de las fichas: nombre mostrado, categoría, dirección, teléfono, sitio web, valoración, número de reseñas, horario.",
   "h2_shape": "Vea cómo es por dentro",
   "shape_link": "El dosier de muestra, anonimizado",
-  "shape_p": "Es el dosier de los cerrajeros de Lyon con todos los nombres de empresa, direcciones y teléfonos enmascarados. Mostramos la forma del entregable, no acusaciones contra negocios con nombre y apellidos.",
+  "shape_p": "Es el dosier de los cerrajeros de Lyon con todos los nombres de empresa, direcciones y teléfonos enmascarados. Mostramos la forma del entregable, no acusaciones contra negocios identificados por su nombre.",
   "h2_48h": "Cómo funcionan las 48 horas",
   "step1": "Usted paga. Sin cuenta, sin suscripción.",
   "step2": "Responde al correo del recibo con dos datos: su oficio y su ciudad (más el barrio o las direcciones que ya conozca, si las tiene). Un minuto, en español, inglés o francés.",

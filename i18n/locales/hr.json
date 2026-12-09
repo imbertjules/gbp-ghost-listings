@@ -6,11 +6,11 @@
   "sample_file": "sample-hr.html",
   "nav_aria": "Jezik",
   "title": "Ghost Listings — Dosje dokaza o konkurentskim unosima na Google Mapsu",
-  "meta_description": "Jedna djelatnost, jedan grad: 25 konkurentskih unosa na Google Mapsu provjereno na temelju javnih podataka, poredano prema vidljivim upozoravajućim signalima, uz citirljiv dokazni list za svaki unos kojemu javni dokaz stoji. $79, jednokratno.",
+  "meta_description": "Jedna djelatnost, jedan grad: 25 konkurentskih unosa na Google Mapsu provjereno na temelju javnih podataka, poredano prema vidljivim upozoravajućim signalima, uz dokazni list koji se može citirati za svaki unos kojemu javni dokaz stoji. $79, jednokratno.",
   "marque": "Ghost Listings Dossier",
   "fil": "Dosje dokaza · konkurentski unosi na Google Mapsu",
   "h1": "Dokazi koje možete podnijeti protiv unosa koji možda ne postoje.",
-  "chapo": "Jedna djelatnost, jedan grad. Čitamo javne stranice 25 unosa koji se rangiraju oko vas, poredamo ih prema vidljivim upozoravajućim signalima i predajemo vam citirljiv dokazni list za svaki unos kojemu javni dokaz stoji — uz tekst prijave koji lijepite u Googleov vlastiti obrazac.",
+  "chapo": "Jedna djelatnost, jedan grad. Čitamo javne stranice 25 unosa koji se rangiraju oko vas, poredamo ih prema vidljivim upozoravajućim signalima i predajemo vam dokazni list koji se može citirati za svaki unos kojemu javni dokaz stoji — uz tekst prijave koji lijepite u Googleov vlastiti obrazac.",
   "price_once": "jednokratno",
   "buy_bullets": [
     "provjereno 25 unosa",
@@ -34,7 +34,7 @@
   "promise_intro": "Ovo su brojke iz uzorka dosjea koji smo izradili prije pisanja ove stranice — stvarno područje, Lyon (Francuska), bravari, 25 unosa pročitanih 23. studenoga 2026. između 10:26 i 10:52 ujutro, bez Google računa i bez plaćenog izvora podataka:",
   "stat1": "unosa pročitano i poredano",
   "stat2": "s najmanje dva neovisna javna upozoravajuća signala",
-  "stat3": "s čvrstim, citirljivim dokazom (zajednička adresa ili udvostručen naziv)",
+  "stat3": "s čvrstim dokazom koji se može citirati (zajednička adresa ili udvostručen naziv)",
   "stat4": "javnog čitanja po području, prije pisanja",
   "note_p": "<strong>Ne prodajemo „25 dokaza”.</strong> U tipičnom području od 25 unosa četiri do šest njih izdrži pred Googleom, a ostalo su argumenti, a ne dokazi. Stranica koja obećava 25 dokaza za 25 unosa izmišljala bi ih. Dobivate rang-listu svih 25, argument za svaki od njih i pravi dokazni list za one koji stoje — prva stranica vašeg dosjea navodi te brojke prije svega ostaloga.",
   "rules_p": "Dva kriterija koja se često prodaju uz ovu vrstu revizije ovdje se <em>ne</em> koriste jer se iz javnih stranica ne mogu pošteno izmjeriti: <strong>broj fotografija</strong> na unosu (Google ne prikazuje upotrebljiv brojač) i <strong>datum prve recenzije</strong> (javni popis više ne nudi sortiranje od najstarijih — do prve recenzije dolazi se samo pomicanjem cijelog popisa). Prodavati vam presudu o bilo kojem od njih bilo bi mišljenje prerušeno u mjerenje.",
@@ -94,7 +94,7 @@
   },
   "store": {
     "title": "Ghost Listings Dossier: dokazi o 25 konkurentskih unosa na Google Mapsu",
-    "short": "Jedna djelatnost, jedan grad: 25 konkurentskih unosa na Google Mapsu provjereno iz javnih podataka, poredano prema upozoravajućim signalima, s citirljivim dokaznim listom i tekstom prijave. PDF + CSV u 48 radnih sati.",
-    "long": "Ghost Listings Dossier je revizija javnih podataka za jednu djelatnost u jednom gradu. Čitamo javne stranice Google Mapsa 25 unosa koji se rangiraju oko vas, poredamo ih prema vidljivim upozoravajućim signalima (zajednička adresa, naziv natrpan ključnim riječima, broj mobitela, upadljiv odnos ocjene i broja recenzija) i predajemo vam rang-listu svih 25.\n\nZa svaki unos kojemu javni dokaz stoji dobivate citirljiv dokazni list s činjenicama, doslovno citiranim Googleovim pravilom s izvorom i gotovim tekstom prijave koji sami lijepite sa svojeg poslovnog računa u Googleov obrazac. Isporuka je e-poštom: PDF (na engleskom ili francuskom) i CSV tablica, u roku od 48 radnih sati.\n\nBudimo jasni: ne prodajemo 25 dokaza; u tipičnom području četiri do šest njih izdrži pred Googleom. Ne podnosimo ništa umjesto vas, ne obećavamo uklanjanje i nikoga ne proglašavamo prevarantom: odlučuje Google. Jednokratno plaćanje od $79 putem Polara, bez pretplate i bez računa."
+    "short": "Jedna djelatnost, jedan grad: 25 konkurentskih unosa na Google Mapsu provjereno iz javnih podataka, poredano prema upozoravajućim signalima, s dokaznim listom koji se može citirati i tekstom prijave. PDF + CSV u 48 radnih sati.",
+    "long": "Ghost Listings Dossier je revizija javnih podataka za jednu djelatnost u jednom gradu. Čitamo javne stranice Google Mapsa 25 unosa koji se rangiraju oko vas, poredamo ih prema vidljivim upozoravajućim signalima (zajednička adresa, naziv natrpan ključnim riječima, broj mobitela, upadljiv odnos ocjene i broja recenzija) i predajemo vam rang-listu svih 25.\n\nZa svaki unos kojemu javni dokaz stoji dobivate dokazni list koji se može citirati s činjenicama, doslovno citiranim Googleovim pravilom s izvorom i gotovim tekstom prijave koji sami lijepite sa svojeg poslovnog računa u Googleov obrazac. Isporuka je e-poštom: PDF (na engleskom ili francuskom) i CSV tablica, u roku od 48 radnih sati.\n\nBudimo jasni: ne prodajemo 25 dokaza; u tipičnom području četiri do šest njih izdrži pred Googleom. Ne podnosimo ništa umjesto vas, ne obećavamo uklanjanje i nikoga ne proglašavamo prevarantom: odlučuje Google. Jednokratno plaćanje od $79 putem Polara, bez pretplate i bez računa."
   }
 }
