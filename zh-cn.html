@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ghost Listings — Google Maps 竞争对手证据档案</title>
+<meta name="description" content="一个行业，一座城市：基于公开数据审核 Google Maps 上 25 个竞争对手商家资料，按可疑信号排序，并为公开证据站得住脚的每个商家资料提供可引用的证据页。$79，一次性付费。">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ghost Listings — Google Maps 竞争对手证据档案">
+<meta property="og:description" content="一个行业，一座城市：基于公开数据审核 Google Maps 上 25 个竞争对手商家资料，按可疑信号排序，并为公开证据站得住脚的每个商家资料提供可引用的证据页。$79，一次性付费。">
+<meta property="og:url" content="https://imbertjules.github.io/gbp-ghost-listings/zh-cn.html">
+<meta property="og:image" content="https://imbertjules.github.io/gbp-ghost-listings/public/ghost-og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://imbertjules.github.io/gbp-ghost-listings/public/ghost-og-image.png">
+<link rel="canonical" href="https://imbertjules.github.io/gbp-ghost-listings/zh-cn.html">
+<style>
+  :root{
+    --ink:#12161c; --ink-2:#3b4657; --gris:#6b7a8f; --trait:#e2e7ee;
+    --papier:#fbfbf9; --carte:#fff; --accent:#0b5c4a; --accent-bg:#eaf4f0; --alerte:#8a3b12; --alerte-bg:#fdf1e9;
+    --radius:10px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--papier);color:var(--ink);
+    font:17px/1.62 "Iowan Old Style","Palatino Linotype",Georgia,serif}
+  .wrap{max-width:52rem;margin:0 auto;padding:0 1.25rem}
+  header.site{border-bottom:1px solid var(--trait);background:#fff}
+  header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 1.25rem}
+  .marque{font:600 .95rem/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.02em}
+  .langues{font:500 .85rem/1 system-ui,sans-serif}
+  .langues a{color:var(--gris);text-decoration:none;padding:.35rem .2rem}
+  .langues a[aria-current]{color:var(--ink);font-weight:700}
+  h1{font-size:clamp(1.8rem,4.6vw,2.7rem);line-height:1.16;margin:2.4rem 0 .8rem;letter-spacing:-.01em}
+  h2{font-size:clamp(1.25rem,2.6vw,1.55rem);line-height:1.25;margin:2.8rem 0 .7rem}
+  h3{font:600 1.02rem/1.35 system-ui,sans-serif;margin:1.6rem 0 .4rem}
+  p{margin:.7rem 0}
+  .chapo{font-size:1.12rem;color:var(--ink-2);max-width:44rem}
+  .fil{font:500 .82rem/1.4 system-ui,sans-serif;color:var(--gris);text-transform:uppercase;letter-spacing:.09em;margin:2rem 0 0}
+  .carte{background:var(--carte);border:1px solid var(--trait);border-radius:var(--radius);padding:1.15rem 1.25rem;margin:1.2rem 0}
+  .grille{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
+  .grille .carte{margin:0}
+  ul,ol{padding-left:1.15rem}
+  li{margin:.4rem 0}
+  .chiffres{display:grid;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));gap:.9rem;margin:1.4rem 0}
+  .chiffre{background:var(--carte);border:1px solid var(--trait);border-radius:var(--radius);padding:1rem}
+  .chiffre b{display:block;font:700 2rem/1 system-ui,sans-serif;color:var(--accent);letter-spacing:-.02em}
+  .chiffre span{display:block;font:500 .84rem/1.35 system-ui,sans-serif;color:var(--gris);margin-top:.45rem}
+  .acheter{background:var(--carte);border:1px solid var(--trait);border-radius:14px;padding:1.6rem 1.35rem;margin:2rem 0;text-align:center}
+  .acheter .prix{font:700 2.6rem/1 system-ui,sans-serif;letter-spacing:-.03em;margin:0}
+  .acheter .prix small{font:500 .95rem/1 system-ui,sans-serif;color:var(--gris);letter-spacing:0}
+  .bouton{display:inline-block;margin:1rem 0 .6rem;padding:.95rem 2rem;border-radius:8px;
+    background:var(--accent);color:#fff;text-decoration:none;
+    font:600 1.05rem/1 system-ui,sans-serif;border:2px solid var(--accent)}
+  .bouton:hover{background:#08473a;border-color:#08473a}
+  .petit{font:.86rem/1.55 system-ui,sans-serif;color:var(--gris)}
+  .note{border-left:3px solid var(--alerte);background:var(--alerte-bg);padding:.85rem 1.1rem;border-radius:0 8px 8px 0;margin:1.3rem 0}
+  footer{border-top:1px solid var(--trait);margin-top:3.5rem;padding:1.6rem 0 2.6rem;font-size:.85rem;color:var(--gris)}
+  footer a{color:var(--ink-2)}
+  a{color:var(--accent)}
+  @media (max-width:32rem){ body{font-size:16px} .acheter .prix{font-size:2.1rem} }
+
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <span class="marque">Ghost Listings Dossier</span>
+    <nav class="langues" aria-label="语言"><a href="./">EN</a> · <a href="fr.html">FR</a> · <a href="langs.html">…</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <p class="fil">证据档案 · Google Maps 竞争对手商家资料</p>
+
+  <h1>对付那些可能根本不存在的商家资料，你需要可以提交的证据。</h1>
+
+  <p class="chapo">一个行业，一座城市。我们阅读排在你周围的 25 个商家资料的公开页面，按可见的可疑信号排序，并为每个公开证据站得住脚的商家资料提供一份可引用的证据页，另附可直接粘贴到 Google 官方表单的举报文本。</p>
+
+  <div class="acheter" id="acheter">
+    <p class="prix">$79 <small>· 一次性付费</small></p>
+    <p class="petit">审核 25 个商家资料 · 25 个全部排名 · 每个有力商家资料一份证据页 · 现成的举报文本</p>
+    <a class="bouton" id="cta" href="https://buy.polar.sh/polar_cl_AaYm5HCPBTFqudWGUHDA3Arn5LeWpDTi5T1W91SdFzR" rel="noopener">购买档案 — $79</a>
+    <p class="petit" role="status" id="cta-etat">安全结账 · 银行卡支付 · $79</p>
+    <p class="petit">银行卡支付由 Polar 处理，Polar 担任 merchant of record（登记销售方）。无需订阅，无需注册账户。</p>
+  </div>
+
+  <h2>你实际会收到什么</h2>
+  <div class="grille">
+    <div class="carte">
+      <h3>1 · 25 个商家资料的完整排名</h3>
+      <p>一张列出所有被审核商家资料的表格，包含得分、其公开页面上可见的可疑信号，以及每个信号对应的字段来源。毫无隐瞒：低分商家资料也会列出。</p>
+    </div>
+    <div class="carte">
+      <h3>2 · 每个有力商家资料一份证据页</h3>
+      <p>针对每个公开证据站得住脚的商家资料：相关事实、附来源链接的 Google 规则原文引用，以及（如有）相互矛盾的两个商家资料。</p>
+    </div>
+    <div class="carte">
+      <h3>3 · 可直接粘贴的举报文本</h3>
+      <p>以你的名义撰写，用于 Google 的“第三方：举报违规”表单。由你从自己的商家账户提交——我们绝不代你提交。</p>
+    </div>
+    <div class="carte">
+      <h3>4 · 你所用语言的 PDF</h3>
+      <p>通过电子邮件以你指定的语言发送 PDF——英语、法语或其他常用语言均可——并附 CSV 格式的排名表，方便你排序或转发。</p>
+    </div>
+  </div>
+
+  <h2>我们的承诺，说清楚</h2>
+  <p>以下是我们在撰写本页之前完成的样本档案的数据：真实区域，法国里昂，锁匠，25 个商家资料，于 2026 年 11 月 23 日上午 10:26 至 10:52 阅读，未使用 Google 账户，也未使用任何付费数据源：</p>
+
+  <div class="chiffres">
+    <div class="chiffre"><b>25</b><span>已阅读并排名的商家资料</span></div>
+    <div class="chiffre"><b>10</b><span>至少有两个相互独立的公开可疑信号的商家资料</span></div>
+    <div class="chiffre"><b>4</b><span>有确凿、可引用证据的商家资料（共用地址或名称重复）</span></div>
+    <div class="chiffre"><b>26 min</b><span>每个区域撰写前的公开阅读时间</span></div>
+  </div>
+
+  <div class="note">
+    <p><strong>我们不卖“25 条证据”。</strong>在一个典型的、有 25 个商家资料的区域里，只有四到六个能在 Google 面前站得住脚，其余的只是论据，不是证据。一个声称 25 个商家资料有 25 条证据的页面，只能是在凭空捏造。你会收到全部 25 个的排名、每一个的论据，以及站得住脚的那些的真实证据页——档案第一页会先说明这些数量，然后才是其他内容。</p>
+  </div>
+
+  <p>这类审核中常被拿来出售的两条规则，这里<em>不</em>使用，因为它们无法根据公开页面如实衡量：商家资料的<strong>照片数量</strong>（Google 不提供可用的计数器）和<strong>第一条评价的日期</strong>（公开列表已不再提供“最早优先”排序——要找到第一条评价，得把整个列表翻到底）。就其中任何一项向你出售结论，都是把意见包装成测量。</p>
+
+  <h2>本档案不做什么</h2>
+  <ul>
+    <li><strong>它不会替你提交任何内容。</strong>不会向任何地方提交任何举报。举报从你的账户、以你的名义发出——这也正是它可信的原因。</li>
+    <li><strong>它不承诺下架。</strong>决定权在 Google，而且只在 Google。出售的是证据和文本，不是结果。</li>
+    <li><strong>它不指控任何人欺诈。</strong>共用地址可能是真正的共用车间，名称重复可能是第二家分店。档案报告公开事实，为其评分，并引用 Google 自己的规则。裁定权属于 Google。</li>
+    <li><strong>它不使用任何私有数据。</strong>只使用任何访客在公开商家资料页面上都能看到的内容：显示名称、类别、地址、电话、网站、评分、评价数量、营业时间。</li>
+  </ul>
+
+  <h2>看看它的样子</h2>
+  <p><a href="sample-zh-cn.html">匿名化的样本档案 → →</a> 这是里昂锁匠的档案，所有公司名称、街道地址和电话号码均已遮蔽。我们展示的是交付成果的形式，而不是对具名企业的指控。</p>
+
+  <h2>48 小时如何运作</h2>
+  <ol>
+    <li>你付款。无需账户，无需订阅。</li>
+    <li>你回复收据邮件，告诉我们两件事：<strong>你的行业</strong>和<strong>你所在的城市</strong>（如果有，再加上你已知的街区或地址）。只需一分钟，用中文、英语或法语均可。</li>
+    <li>在 <strong>48 个工作小时</strong>内，你会通过电子邮件收到 PDF 和 CSV。如果该区域商家资料过少、无法审核（少于十个），我们会在开始前告知你，而不是卖给你一份空洞的排名。</li>
+  </ol>
+
+  <h2>常见问题</h2>
+  <h3>这合法吗？</h3>
+  <p>合法。档案中的每个字段都来自任何访客都能打开的公开页面。不从任何私有账户抓取数据，不使用 Google 账户，也不收集任何个人的个人数据——只涉及商家资料自身公布的企业信息。</p>
+  <h3>谁会购买？</h3>
+  <p>看到幽灵竞争对手排在自己商家资料之上的本地从业者——锁匠、水管工、暖通工程师、汽修店——以及为多家此类商户维护商家资料、需要按城市出具档案的本地 SEO 机构。</p>
+  <h3>我的竞争对手会被告知吗？</h3>
+  <p>不会。不会向任何人发送任何内容。你是档案的唯一接收者；是否举报、何时举报，都由你决定。</p>
+  <h3>我可以要求其他城市或行业吗？</h3>
+  <p>可以——这正是本产品的意义所在。一份档案涵盖一个城市的一个行业。如需多个城市，请每个城市各购买一份。</p>
+  <h3>如果档案什么都没发现怎么办？</h3>
+  <p>那它就会如实说明，并用排名来证明。一个 25 个商家资料看起来都真实的区域，本身就是一个真实的答案：它告诉你哪里<em>不</em>值得花时间。你仍会收到排名。</p>
+
+  <div class="acheter">
+    <p class="prix">$79 <small>· 一次性付费</small></p>
+    <a class="bouton" href="https://buy.polar.sh/polar_cl_AaYm5HCPBTFqudWGUHDA3Arn5LeWpDTi5T1W91SdFzR" rel="noopener">购买档案 — $79</a>
+    <p class="petit">银行卡支付，由 Polar（merchant of record）处理。48 个工作小时内交付。</p>
+  </div>
+
+  <h2 id="mentions">发布者</h2>
+  <p class="petit">Jules Imbert——个体经营者（EI JULES IMBERT，micro-entreprise），SIREN 808 657 993，注册地址：36 rue Lautréamont, 93300 Aubervilliers, France。联系方式：<a href="mailto:imbertjules@gmail.com">imbertjules@gmail.com</a>。不适用增值税，依据法国《税法典》（CGI）第 293 B 条。本档案属于文档服务：不构成法律意见，也不保证 Google 作出任何决定。</p>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Ghost Listings Dossier</strong> — 基于公开数据对 Google Maps 上竞争对手商家资料的审核，每份档案对应一个行业、一座城市。<br>
+    样本数据来自 2026 年 11 月 23 日对里昂 25 个锁匠商家资料的真实审核。
+    <a href="./">英文版</a> · <a href="fr.html">法文版</a> · <a href="sample-zh-cn.html">匿名化样本</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

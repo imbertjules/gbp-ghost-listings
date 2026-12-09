@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ghost Listings — Bevisdossier om konkurrenter på Google Maps</title>
+<meta name="description" content="Én bransje, én by: 25 konkurrentoppføringer på Google Maps gjennomgått ut fra offentlige data, rangert etter varselsignaler, med et siterbart bevisark for hver oppføring der det offentlige beviset holder. $79, engangsbeløp.">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ghost Listings — Bevisdossier om konkurrenter på Google Maps">
+<meta property="og:description" content="Én bransje, én by: 25 konkurrentoppføringer på Google Maps gjennomgått ut fra offentlige data, rangert etter varselsignaler, med et siterbart bevisark for hver oppføring der det offentlige beviset holder. $79, engangsbeløp.">
+<meta property="og:url" content="https://imbertjules.github.io/gbp-ghost-listings/nb.html">
+<meta property="og:image" content="https://imbertjules.github.io/gbp-ghost-listings/public/ghost-og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://imbertjules.github.io/gbp-ghost-listings/public/ghost-og-image.png">
+<link rel="canonical" href="https://imbertjules.github.io/gbp-ghost-listings/nb.html">
+<style>
+  :root{
+    --ink:#12161c; --ink-2:#3b4657; --gris:#6b7a8f; --trait:#e2e7ee;
+    --papier:#fbfbf9; --carte:#fff; --accent:#0b5c4a; --accent-bg:#eaf4f0; --alerte:#8a3b12; --alerte-bg:#fdf1e9;
+    --radius:10px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--papier);color:var(--ink);
+    font:17px/1.62 "Iowan Old Style","Palatino Linotype",Georgia,serif}
+  .wrap{max-width:52rem;margin:0 auto;padding:0 1.25rem}
+  header.site{border-bottom:1px solid var(--trait);background:#fff}
+  header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 1.25rem}
+  .marque{font:600 .95rem/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.02em}
+  .langues{font:500 .85rem/1 system-ui,sans-serif}
+  .langues a{color:var(--gris);text-decoration:none;padding:.35rem .2rem}
+  .langues a[aria-current]{color:var(--ink);font-weight:700}
+  h1{font-size:clamp(1.8rem,4.6vw,2.7rem);line-height:1.16;margin:2.4rem 0 .8rem;letter-spacing:-.01em}
+  h2{font-size:clamp(1.25rem,2.6vw,1.55rem);line-height:1.25;margin:2.8rem 0 .7rem}
+  h3{font:600 1.02rem/1.35 system-ui,sans-serif;margin:1.6rem 0 .4rem}
+  p{margin:.7rem 0}
+  .chapo{font-size:1.12rem;color:var(--ink-2);max-width:44rem}
+  .fil{font:500 .82rem/1.4 system-ui,sans-serif;color:var(--gris);text-transform:uppercase;letter-spacing:.09em;margin:2rem 0 0}
+  .carte{background:var(--carte);border:1px solid var(--trait);border-radius:var(--radius);padding:1.15rem 1.25rem;margin:1.2rem 0}
+  .grille{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
+  .grille .carte{margin:0}
+  ul,ol{padding-left:1.15rem}
+  li{margin:.4rem 0}
+  .chiffres{display:grid;grid-template-columns:repeat(auto-fit,minmax(8rem,1fr));gap:.9rem;margin:1.4rem 0}
+  .chiffre{background:var(--carte);border:1px solid var(--trait);border-radius:var(--radius);padding:1rem}
+  .chiffre b{display:block;font:700 2rem/1 system-ui,sans-serif;color:var(--accent);letter-spacing:-.02em}
+  .chiffre span{display:block;font:500 .84rem/1.35 system-ui,sans-serif;color:var(--gris);margin-top:.45rem}
+  .acheter{background:var(--carte);border:1px solid var(--trait);border-radius:14px;padding:1.6rem 1.35rem;margin:2rem 0;text-align:center}
+  .acheter .prix{font:700 2.6rem/1 system-ui,sans-serif;letter-spacing:-.03em;margin:0}
+  .acheter .prix small{font:500 .95rem/1 system-ui,sans-serif;color:var(--gris);letter-spacing:0}
+  .bouton{display:inline-block;margin:1rem 0 .6rem;padding:.95rem 2rem;border-radius:8px;
+    background:var(--accent);color:#fff;text-decoration:none;
+    font:600 1.05rem/1 system-ui,sans-serif;border:2px solid var(--accent)}
+  .bouton:hover{background:#08473a;border-color:#08473a}
+  .petit{font:.86rem/1.55 system-ui,sans-serif;color:var(--gris)}
+  .note{border-left:3px solid var(--alerte);background:var(--alerte-bg);padding:.85rem 1.1rem;border-radius:0 8px 8px 0;margin:1.3rem 0}
+  footer{border-top:1px solid var(--trait);margin-top:3.5rem;padding:1.6rem 0 2.6rem;font-size:.85rem;color:var(--gris)}
+  footer a{color:var(--ink-2)}
+  a{color:var(--accent)}
+  @media (max-width:32rem){ body{font-size:16px} .acheter .prix{font-size:2.1rem} }
+
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <span class="marque">Ghost Listings Dossier</span>
+    <nav class="langues" aria-label="Språk"><a href="./">EN</a> · <a href="fr.html">FR</a> · <a href="langs.html">…</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <p class="fil">Bevisdossier · Konkurrentoppføringer på Google Maps</p>
+
+  <h1>Bevis du kan legge frem mot oppføringer som kanskje ikke finnes.</h1>
+
+  <p class="chapo">Én bransje, én by. Vi leser de offentlige sidene til de 25 oppføringene som rangerer rundt deg, rangerer dem etter synlige varselsignaler og gir deg et siterbart bevisark for hver oppføring der det offentlige beviset holder — pluss klageteksten du kan lime rett inn i Googles eget skjema.</p>
+
+  <div class="acheter" id="acheter">
+    <p class="prix">$79 <small>· engangsbeløp</small></p>
+    <p class="petit">25 oppføringer gjennomgått · rangering av alle 25 · bevisark per solid oppføring · ferdig utfylt klagetekst</p>
+    <a class="bouton" id="cta" href="https://buy.polar.sh/polar_cl_AaYm5HCPBTFqudWGUHDA3Arn5LeWpDTi5T1W91SdFzR" rel="noopener">Kjøp dossieret — $79</a>
+    <p class="petit" role="status" id="cta-etat">Sikker betaling · kortbetaling · $79</p>
+    <p class="petit">Kortbetalingen håndteres av Polar, som er merchant of record. Ikke noe abonnement, og du trenger ikke opprette konto.</p>
+  </div>
+
+  <h2>Dette får du</h2>
+  <div class="grille">
+    <div class="carte">
+      <h3>1 · Hele rangeringen av 25</h3>
+      <p>En tabell over alle oppføringene som er gjennomgått, med poengsum, varselsignalene som er synlige på den offentlige siden, og feltet hvert signal kommer fra. Ingenting er skjult: oppføringer med lav poengsum står også på listen.</p>
+    </div>
+    <div class="carte">
+      <h3>2 · Et bevisark per solid oppføring</h3>
+      <p>For hver oppføring der det offentlige beviset holder: faktaene, Googles regel sitert ordrett med lenke til kilden, og de to oppføringene som motsier hverandre der det er tilfellet.</p>
+    </div>
+    <div class="carte">
+      <h3>3 · Klageteksten, klar til å limes inn</h3>
+      <p>Skrevet i ditt navn, for Googles skjema «tredjeparter: rapporter et brudd». Du sender den inn fra din egen bedriftskonto — vi sender aldri inn på dine vegne.</p>
+    </div>
+    <div class="carte">
+      <h3>4 · En PDF på ditt språk</h3>
+      <p>Leveres på e-post som PDF på språket du ber om — engelsk, fransk eller et annet utbredt språk — sammen med rangeringstabellen som CSV, slik at du kan sortere eller videresende den.</p>
+    </div>
+  </div>
+
+  <h2>Løftet, helt nøyaktig</h2>
+  <p>Dette er tallene fra eksempeldossieret vi laget før vi skrev denne siden — en reell sone, Lyon (Frankrike), låsesmeder, 25 oppføringer lest 23. november 2026 mellom kl. 10.26 og 10.52 om morgenen, uten Google-konto og uten betalte datakilder:</p>
+
+  <div class="chiffres">
+    <div class="chiffre"><b>25</b><span>oppføringer lest og rangert</span></div>
+    <div class="chiffre"><b>10</b><span>med minst to uavhengige offentlige varselsignaler</span></div>
+    <div class="chiffre"><b>4</b><span>med solid, siterbart bevis (felles adresse eller duplisert navn)</span></div>
+    <div class="chiffre"><b>26 min</b><span>offentlig lesing per sone, før skrivingen</span></div>
+  </div>
+
+  <div class="note">
+    <p><strong>Vi selger ikke «25 bevis».</strong> I en typisk sone med 25 oppføringer holder fire til seks overfor Google, og resten er argumenter, ikke bevis. En side som lover 25 bevis for 25 oppføringer, måtte ha funnet på dem. Du får rangeringen av alle 25, argumentet for hver enkelt og et ekte bevisark for dem som holder — første side i dossieret oppgir disse tallene før noe annet.</p>
+  </div>
+
+  <p>To regler som ofte selges i slike gjennomganger brukes <em>ikke</em> her, fordi de ikke kan måles ærlig ut fra offentlige sider: <strong>antall bilder</strong> på en oppføring (Google viser ingen brukbar teller) og <strong>datoen for den første omtalen</strong> (den offentlige listen har ikke lenger sortering med eldste først — for å komme til den første omtalen må du bla gjennom hele listen). Å selge deg en dom på det ene eller det andre ville vært en mening utkledd som en måling.</p>
+
+  <h2>Dette gjør ikke dossieret</h2>
+  <ul>
+    <li><strong>Det sender ikke inn noe for deg.</strong> Ingen rapport sendes noe sted. Klagen går fra kontoen din, i ditt navn — og det er også det som gjør den troverdig.</li>
+    <li><strong>Det lover ingen fjerning.</strong> Google avgjør, og bare Google. Det som selges, er bevisene og teksten, ikke utfallet.</li>
+    <li><strong>Det kaller ingen for svindler.</strong> En felles adresse kan være et ekte felles verksted, og et duplisert navn kan være en filial. Dossieret rapporterer offentlige fakta, gir dem poeng og siterer Googles egne regler. Vurderingen er Googles.</li>
+    <li><strong>Det bruker ingen private data.</strong> Bare det enhver besøkende ser på de offentlige oppføringssidene: visningsnavn, kategori, adresse, telefon, nettsted, vurdering, antall omtaler, åpningstider.</li>
+  </ul>
+
+  <h2>Se hvordan det ser ut</h2>
+  <p><a href="sample-nb.html">Eksempeldossieret, anonymisert → →</a> Det er dossieret om låsesmeder i Lyon der alle firmanavn, gateadresser og telefonnumre er maskert. Vi viser formen på leveransen, ikke anklager mot navngitte virksomheter.</p>
+
+  <h2>Slik fungerer de 48 timene</h2>
+  <ol>
+    <li>Du betaler. Ingen konto, ikke noe abonnement.</li>
+    <li>Du svarer på kvitteringen på e-post med to opplysninger: <strong>bransjen din</strong> og <strong>byen din</strong> (pluss bydelen eller adressene du allerede kjenner til, hvis du har noen). Det tar ett minutt, på ditt eget språk, engelsk eller fransk.</li>
+    <li>Innen <strong>48 arbeidstimer</strong> får du PDF-en og CSV-filen på e-post. Hvis det viser seg at sonen er for liten til å gjennomgå (færre enn ti oppføringer), sier vi fra før vi begynner, i stedet for å selge deg en tom rangering.</li>
+  </ol>
+
+  <h2>Spørsmål</h2>
+  <h3>Er dette lovlig?</h3>
+  <p>Ja. Alle felt i dossieret finnes på en offentlig side som enhver besøkende kan åpne. Ingenting hentes fra en privat konto, ingen Google-konto brukes, og det samles ikke inn personopplysninger om enkeltpersoner — bare virksomhetsopplysningene en oppføring selv publiserer.</p>
+  <h3>Hvem kjøper dette?</h3>
+  <p>Den lokale håndverkeren som ser fantomkonkurrenter over sin egen oppføring — låsesmeder, rørleggere, varmeteknikere, verksteder — og det lokale SEO-byrået som vedlikeholder oppføringer for flere av dem og trenger ett dossier per by.</p>
+  <h3>Får konkurrentene mine vite det?</h3>
+  <p>Nei. Ingenting sendes til noen. Du er den eneste mottakeren av dossieret, og om du sender inn en klage, og når, bestemmer du selv.</p>
+  <h3>Kan jeg be om en annen by eller bransje?</h3>
+  <p>Ja — det er selve produktet. Ett dossier dekker én bransje i én by. Trenger du flere byer, kjøper du ett per by.</p>
+  <h3>Hva om dossieret ikke finner noe?</h3>
+  <p>Da sier det det, med rangeringen som bevis. En sone der alle 25 oppføringene ser ekte ut, er et reelt svar: det forteller deg hvor du <em>ikke</em> bør bruke tiden din. Du får fortsatt rangeringen.</p>
+
+  <div class="acheter">
+    <p class="prix">$79 <small>· engangsbeløp</small></p>
+    <a class="bouton" href="https://buy.polar.sh/polar_cl_AaYm5HCPBTFqudWGUHDA3Arn5LeWpDTi5T1W91SdFzR" rel="noopener">Kjøp dossieret — $79</a>
+    <p class="petit">Betaling med kort, håndtert av Polar (merchant of record). Leveres innen 48 arbeidstimer.</p>
+  </div>
+
+  <h2 id="mentions">Utgiver</h2>
+  <p class="petit">Jules Imbert — enkeltpersonforetak (EI JULES IMBERT, micro-entreprise), SIREN 808 657 993, registrert på 36 rue Lautréamont, 93300 Aubervilliers, Frankrike. Kontakt: <a href="mailto:imbertjules@gmail.com">imbertjules@gmail.com</a>. Merverdiavgift gjelder ikke, art. 293 B i den franske skatteloven (CGI). Dossieret er en dokumentasjonstjeneste: det er ikke juridisk rådgivning, og det garanterer ingen avgjørelse fra Google.</p>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Ghost Listings Dossier</strong> — gjennomgang av konkurrentoppføringer på Google Maps basert på offentlige data, én bransje og én by per dossier.<br>
+    Tallene i eksempelet stammer fra en reell gjennomgang av 25 oppføringer for låsesmeder i Lyon, 23. november 2026.
+    <a href="./">Engelsk versjon</a> · <a href="fr.html">Fransk versjon</a> · <a href="sample-nb.html">Anonymisert eksempel</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
