@@ -71,6 +71,18 @@
   .ancre{scroll-margin-top:1rem}
   @media (max-width:32rem){ body{font-size:16px} .acheter .prix{font-size:2.1rem} }
 </style>
+<script src="https://browser.sentry-cdn.com/11.28.0/bundle.tracing.min.js" crossorigin="anonymous"></script>
+<script>
+  if (window.Sentry) {
+    Sentry.init({
+      dsn: "https://f2438064546546078b560cf5e6256dac@o4512617199697920.ingest.de.sentry.io/4512630862315600",
+      environment: "production",
+      release: "gbp-ghost-listings@2026-12-20",
+      tracesSampleRate: 0.1,
+      ignoreErrors: ["ResizeObserver loop limit exceeded", "Non-Error promise rejection captured"],
+    });
+  }
+</script>
 </head>
 <body>
 
