@@ -15,6 +15,36 @@ CHECKOUT = "https://buy.polar.sh/polar_cl_AaYm5HCPBTFqudWGUHDA3Arn5LeWpDTi5T1W91
 OG_IMAGE = "https://imbertjules.github.io/gbp-ghost-listings/public/ghost-og-image.png"
 BASE_URL = "https://imbertjules.github.io/gbp-ghost-listings/"
 
+MATOMO_SNIPPET = """<!-- Matomo -->
+<script>
+  var _paq = window._paq = window._paq || [];
+  _paq.push(['disableCookies']);
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u = "https://matomo.idfluent.com/";
+    _paq.push(['setTrackerUrl', u + 'matomo.php']);
+    _paq.push(['setSiteId', '27']);
+    var d = document, g = d.createElement('script'), s = d.getElementsByTagName('script')[0];
+    g.async = true; g.src = u + 'matomo.js'; s.parentNode.insertBefore(g, s);
+  })();
+</script>
+<!-- End Matomo Code -->"""
+
+SENTRY_SNIPPET = """<script src="https://browser.sentry-cdn.com/11.28.0/bundle.tracing.min.js" crossorigin="anonymous"></script>
+<script>
+  if (window.Sentry) {
+    Sentry.init({
+      dsn: "https://f2438064546546078b560cf5e6256dac@o4512617199697920.ingest.de.sentry.io/4512630862315600",
+      environment: "production",
+      release: "gbp-ghost-listings@2026-12-20",
+      tracesSampleRate: 0.1,
+      ignoreErrors: ["ResizeObserver loop limit exceeded", "Non-Error promise rejection captured"],
+    });
+  }
+</script>
+"""
+
 def _extract_style(html: str) -> str:
     start = html.index("<style>")
     end = html.index("</style>") + len("</style>")
@@ -145,6 +175,7 @@ def product_page(t: dict) -> str:
   @media (max-width:32rem){{ body{{font-size:16px}} .acheter .prix{{font-size:2.1rem}} }}
 {rtl}
 </style>
+{SENTRY_SNIPPET}{MATOMO_SNIPPET}
 </head>
 <body>
 
@@ -378,6 +409,7 @@ def langs_page() -> str:
   ul{{columns:2;gap:2rem}}
   a{{color:#0b5c4a}}
 </style>
+{SENTRY_SNIPPET}{MATOMO_SNIPPET}
 </head>
 <body>
 <h1>Ghost Listings Dossier</h1>
